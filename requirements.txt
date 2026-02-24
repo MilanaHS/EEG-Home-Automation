@@ -1,0 +1,33 @@
+# ── Core ML ──────────────────────────────────────────────────────
+# For GPU: visit https://pytorch.org/get-started/locally/
+# CPU install (works everywhere):
+torch
+torchvision
+numpy>=1.24.0
+scikit-learn>=1.3.0
+scipy>=1.11.0
+
+# ── EEG Processing ───────────────────────────────────────────────
+mne>=1.5.0
+
+# ── Computer Vision ──────────────────────────────────────────────
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+
+# ── Voice (Text-to-Speech) ───────────────────────────────────────
+pyttsx3>=2.90
+
+# ── Home Automation ──────────────────────────────────────────────
+paho-mqtt>=1.6.0
+
+# ── Visualization ────────────────────────────────────────────────
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# ── Utilities ────────────────────────────────────────────────────
+tqdm>=4.65.0
+pandas>=2.0.0
+python-dotenv>=1.0.0
+
+# ── Optional: SMS alerts ─────────────────────────────────────────
+# twilio>=8.0.0

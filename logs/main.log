@@ -1,0 +1,10 @@
+23:42:00 | main | INFO | ============================================================
+23:42:00 | main | INFO |   BCI SYSTEM — TRAINING MODE
+23:42:00 | main | INFO | ============================================================
+23:42:06 | main | INFO | Loading EEGMMIDB — 5 subjects...
+23:46:53 | main | INFO | 
+Generating plots...
+23:48:22 | main | INFO |    Run 'python main.py --mode run' to start the BCI system.
+23:49:00 | main | INFO | ============================================================
+23:49:00 | main | INFO |   BCI HOME AUTOMATION SYSTEM — STARTING
+23:49:00 | main | INFO | ============================================================
